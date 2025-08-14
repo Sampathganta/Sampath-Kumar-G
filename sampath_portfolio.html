@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sampath Kumar G – Portfolio</title>
+  <meta name="description" content="Portfolio of Sampath Kumar G – Marine Microbial Oceanography & Aquaculture Researcher." />
+  <meta property="og:title" content="Sampath Kumar G – Portfolio" />
+  <meta property="og:description" content="Research projects, experience, and contact information." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0ea5e9" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%230ea5e9'/%3E%3Ctext x='50' y='58' font-size='46' text-anchor='middle' fill='white' font-family='Arial,Helvetica,sans-serif'%3ES%3C/text%3E%3C/svg%3E" />
+  <style>
+    /* ... Keep existing CSS as-is ... */
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav" role="navigation" aria-label="Main">
+      <a class="logo" href="#home" aria-label="Home">
+        <span class="logo-mark" aria-hidden="true"></span>
+        <span>Sampath Kumar G</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="cta">Contact</a>
+      </nav>
+      <button class="menu" aria-label="Open menu" aria-controls="mobile" aria-expanded="false">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <div id="mobile" class="container mobile" aria-label="Mobile menu">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="cta">Contact</a>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="container hero" aria-labelledby="intro-title">
+      <div>
+        <span class="badge" aria-label="Available for opportunities">
+          <span style="width:8px;height:8px;border-radius:50%;background:var(--brand-2);display:inline-block"></span>
+          Open to opportunities
+        </span>
+        <h1 id="intro-title">Hi, I’m <span style="background:linear-gradient(135deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent">Sampath Kumar G</span>.<br/> Senior Researcher – Marine Microbial Oceanography & Aquaculture Researcher.</h1>
+        <p class="lead">PhD-qualified researcher at ICAR-Central Marine Fisheries Research Institute, focused on marine microbial ecology, molecular biology, and aquaculture technologies.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">See Projects</a>
+          <a class="btn" href="mailto:your.email@example.com">Email Me</a>
+        </div>
+      </div>
+      <div class="portrait" aria-label="Portrait placeholder">
+        <span>🪪</span>
+      </div>
+    </section>
+
+    <section id="projects" class="container" aria-labelledby="projects-title">
+      <h2 id="projects-title" class="section-title">Featured Projects</h2>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>Marine Microbial Diversity in Coastal Ecosystems</h3>
+          <p class="muted">Investigated microbial diversity in coastal ecosystems to understand their role in nutrient cycling and ecosystem health.</p>
+        </article>
+        <article class="card">
+          <h3>Development of Sustainable Aquaculture Practices</h3>
+          <p class="muted">Developed and tested sustainable aquaculture practices to improve productivity while minimizing environmental impact.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="container" aria-labelledby="exp-title">
+      <h2 id="exp-title" class="section-title">Experience</h2>
+      <div class="card">
+        <div class="timeline" aria-label="Work and education timeline">
+          <div class="t-item">
+            <h3>Senior Researcher · ICAR-Central Marine Fisheries Research Institute</h3>
+            <div class="meta">Present · India</div>
+            <p>Focus on marine microbial ecology, molecular biology, and sustainable aquaculture research.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="container" aria-labelledby="about-title">
+      <h2 id="about-title" class="section-title">About</h2>
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>Bio</h3>
+          <p>I am a PhD-qualified researcher specializing in marine microbial ecology, molecular biology, and aquaculture technologies. I aim to advance sustainable practices and enhance marine biodiversity.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="container" aria-labelledby="contact-title">
+      <h2 id="contact-title" class="section-title">Contact</h2>
+      <div class="card">
+        <p>Want to collaborate or just say hi? Email me at
+          <a href="mailto:your.email@example.com">your.email@example.com</a> or reach out on:
+        </p>
+        <div class="social" aria-label="Social links">
+          <a href="https://www.linkedin.com/in/sampath-kumar-g-ph-d-69535238" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <div class="grid grid-2">
+      <div>© <span id="year"></span> Sampath Kumar G. All rights reserved.</div>
+      <div style="text-align:right">Built with ♥ — <a href="#home">Back to top</a></div>
+    </div>
+  </footer>
+
+  <script>
+    const menuBtn = document.querySelector('.menu');
+    const mobile = document.getElementById('mobile');
+    if (menuBtn && mobile) {
+      menuBtn.addEventListener('click', () => {
+        const open = mobile.classList.toggle('open');
+        menuBtn.setAttribute('aria-expanded', String(open));
+      });
+    }
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
